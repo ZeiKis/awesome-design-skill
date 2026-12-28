@@ -35,7 +35,39 @@ The skill is deliberately lazy: only the short description sits in context until
 
 ## Install
 
-Clone the folder into a skills directory your agent scans. The directory name (`awesome-design-skill`) must contain `SKILL.md` at its root.
+The directory name (`awesome-design-skill`) must contain `SKILL.md` at its root. Pick whichever of these three fits you.
+
+### Option 1 — paste one prompt into your agent
+
+Send this to Cursor, Claude Code, Codex, WorkBuddy, or any agent that can run shell commands:
+
+```text
+Install the skill at https://github.com/ZeiKis/awesome-design-skill into this agent's user-level skills directory:
+
+- Claude Code: ~/.claude/skills/awesome-design-skill
+- Cursor: ~/.cursor/skills/awesome-design-skill (or ~/.agents/skills/awesome-design-skill)
+- Codex: ~/.codex/skills/awesome-design-skill
+- WorkBuddy: ~/.workbuddy/skills/awesome-design-skill
+- Anything else: .agents/skills/awesome-design-skill inside this project
+
+Clone https://github.com/ZeiKis/awesome-design-skill.git into the right folder (if it already exists, pull the latest main instead). Confirm SKILL.md and design-md/ are at the root of the installed folder, then tell me how to invoke awesome-design-skill and whether I need to restart the session.
+```
+
+### Option 2 — one command
+
+Uses the open [skills CLI](https://github.com/vercel-labs/skills), which auto-detects your agents and links the skill into the right directory. Requires Node.js 22.20+.
+
+```bash
+# user-level (available in every project)
+npx skills add ZeiKis/awesome-design-skill -g -y
+
+# current project only
+npx skills add ZeiKis/awesome-design-skill -y
+```
+
+### Option 3 — git clone by hand
+
+Clone the folder into a skills directory your agent scans.
 
 ```bash
 # Cursor (user-level)
