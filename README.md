@@ -35,27 +35,27 @@ The skill is deliberately lazy: only the short description sits in context until
 
 ## Install
 
-The directory name (`awesome-design-skill`) must contain `SKILL.md` at its root. Pick whichever of these three fits you.
+The directory name (`awesome-design-skill`) must contain `SKILL.md` at its root. Pick whichever of these four fits you.
 
-### Option 1 — paste one prompt into your agent
+### Option 1 — one prompt: clone it
 
-Send this to Cursor, Claude Code, Codex, WorkBuddy, or any agent that can run shell commands:
+Send this to Cursor, Claude Code, Codex, WorkBuddy, or any agent that can run shell commands and has git:
 
 ```text
-Install the skill at https://github.com/ZeiKis/awesome-design-skill into this agent's user-level skills directory:
-
-- Claude Code: ~/.claude/skills/awesome-design-skill
-- Cursor: ~/.cursor/skills/awesome-design-skill (or ~/.agents/skills/awesome-design-skill)
-- Codex: ~/.codex/skills/awesome-design-skill
-- WorkBuddy: ~/.workbuddy/skills/awesome-design-skill
-- Anything else: .agents/skills/awesome-design-skill inside this project
-
-Clone https://github.com/ZeiKis/awesome-design-skill.git into the right folder (if it already exists, pull the latest main instead). Confirm SKILL.md and design-md/ are at the root of the installed folder, then tell me how to invoke awesome-design-skill and whether I need to restart the session.
+Install the Agent Skill at https://github.com/ZeiKis/awesome-design-skill into the skills directory of the agent you are running as. Clone the repository with git into that directory (if the folder already exists, pull the latest main instead), so that SKILL.md and design-md/ sit at the root of the installed awesome-design-skill folder. Then tell me how to invoke awesome-design-skill and whether I need to restart this session.
 ```
 
-### Option 2 — one command
+### Option 2 — one prompt: download it (no git needed)
 
-Uses the open [skills CLI](https://github.com/vercel-labs/skills), which auto-detects your agents and links the skill into the right directory. Requires Node.js 22.20+.
+If the agent can fetch URLs but git isn't available:
+
+```text
+Install the Agent Skill at https://github.com/ZeiKis/awesome-design-skill into the skills directory of the agent you are running as. Download the repository as a zip from https://github.com/ZeiKis/awesome-design-skill/archive/refs/heads/main.zip, extract it, and place the files so that SKILL.md and design-md/ sit at the root of the installed awesome-design-skill folder. Then tell me how to invoke awesome-design-skill and whether I need to restart this session.
+```
+
+### Option 3 — one command
+
+Uses the open [skills CLI](https://github.com/vercel-labs/skills), which detects your agents and links the skill into the right directories. Requires Node.js 22.20+. Verified: it resolves this repo, finds the single skill at the root, installs it to `.agents/skills/awesome-design-skill`, and symlinks it for agents like Claude Code, Cursor, and Codex.
 
 ```bash
 # user-level (available in every project)
@@ -65,7 +65,7 @@ npx skills add ZeiKis/awesome-design-skill -g -y
 npx skills add ZeiKis/awesome-design-skill -y
 ```
 
-### Option 3 — git clone by hand
+### Option 4 — git clone by hand
 
 Clone the folder into a skills directory your agent scans.
 
