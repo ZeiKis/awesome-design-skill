@@ -17,6 +17,8 @@
   <img alt="works with Cursor, Claude Code, Codex, WorkBuddy" src="https://img.shields.io/badge/works%20with-Cursor%20%C2%B7%20Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20WorkBuddy-101310?style=flat-square">
 </p>
 
+<p align="center"><sub>Built on <a href="https://github.com/VoltAgent/awesome-design-md">VoltAgent/awesome-design-md</a> · MIT License, Copyright (c) 2026 VoltAgent · unofficial, not endorsed by VoltAgent or any brand</sub></p>
+
 Your coding agent can already build any page. It just doesn't know what the page should *look* like — so it reaches for the same rounded cards, the same soft shadow, the same safe gradient. This skill hands it a taste library: **134 design-system specs reverse-engineered from sites people actually admire** — Stripe, Linear, Vercel, Anthropic, Apple, Figma, Raycast, Supabase — written in the one format agents follow best: plain markdown called `DESIGN.md`.
 
 Say *"build a pricing page in the style of Stripe"* and your agent opens `design-md/stripe/DESIGN.md`, then builds from that brand's real palette, type scale, spacing rhythm, component rules, and do's-and-don'ts. No Figma plugin, no JSON schema, no API key.

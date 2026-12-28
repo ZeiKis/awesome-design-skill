@@ -17,6 +17,8 @@
   <img alt="支持 Cursor、Claude Code、Codex、WorkBuddy" src="https://img.shields.io/badge/works%20with-Cursor%20%C2%B7%20Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20WorkBuddy-101310?style=flat-square">
 </p>
 
+<p align="center"><sub>基于 <a href="https://github.com/VoltAgent/awesome-design-md">VoltAgent/awesome-design-md</a> 构建 · MIT License，Copyright (c) 2026 VoltAgent · 非官方项目，与 VoltAgent 及所引用品牌无关联或背书关系</sub></p>
+
 你的编程 agent 已经能写任何页面了，只是它不知道该长什么样——于是每次都端出同一套圆角卡片、同一层柔和阴影、同一条最安全的渐变。这个 skill 给它一座「品味库」：**134 份从人们真心欣赏的网站里逆向拆解出的设计系统**——Stripe、Linear、Vercel、Anthropic、Apple、Figma、Raycast、Supabase——用的还是 agent 最吃得透的格式：一份叫 `DESIGN.md` 的纯 Markdown。
 
 说一句「按 Stripe 的风格做一个定价页」，agent 就会打开 `design-md/stripe/DESIGN.md`，照着这个品牌真实的色板、字阶、间距节奏、组件规则和「不要做」清单来搭页面。不需要 Figma 插件，不需要 JSON schema，不需要 API key。
