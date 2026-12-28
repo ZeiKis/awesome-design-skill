@@ -2,7 +2,7 @@
   <img src="./assets/banner.svg" alt="awesome-design-skill — 134 种设计语言，一个 skill" width="1440">
 </p>
 
-<h1 align="center">awesome-design-skill</h1>
+<h1 align="center">Awesome-Design-Skill</h1>
 
 <p align="center"><strong>134 套真实设计系统，一个 Agent Skill。告别人手一份的圆角卡片加紫色渐变。</strong></p>
 

@@ -2,7 +2,7 @@
   <img src="./assets/banner.svg" alt="awesome-design-skill — 134 design languages, one skill" width="1440">
 </p>
 
-<h1 align="center">awesome-design-skill</h1>
+<h1 align="center">Awesome-Design-Skill</h1>
 
 <p align="center"><strong>134 real design systems. One agent skill. No more purple-gradient slop.</strong></p>
 
