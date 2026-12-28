@@ -7,6 +7,10 @@
 <p align="center"><strong>134 real design systems. One agent skill. No more purple-gradient slop.</strong></p>
 
 <p align="center">
+  <strong>English</strong> | <a href="./README.zh-CN.md">简体中文</a>
+</p>
+
+<p align="center">
   <a href="https://github.com/ZeiKis/awesome-design-skill"><img alt="stars" src="https://img.shields.io/github/stars/ZeiKis/awesome-design-skill?style=flat-square&color=3F46FF"></a>
   <a href="./LICENSE"><img alt="license MIT" src="https://img.shields.io/badge/license-MIT-101310?style=flat-square"></a>
   <img alt="134 design languages" src="https://img.shields.io/badge/design%20languages-134-3F46FF?style=flat-square">
@@ -378,6 +382,8 @@ The documents come from upstream and are kept verbatim. Packaging issues (skill 
 ```
 awesome-design-skill/
 ├── SKILL.md             # skill entry — when to trigger, how to use, index of all 134 slugs
+├── README.md            # English
+├── README.zh-CN.md      # 简体中文
 ├── design-md/<brand>/   # DESIGN.md (+ short README.md) per brand
 ├── assets/
 │   ├── banner.svg       # README header
